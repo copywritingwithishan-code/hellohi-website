@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[Insert Name] | Total Channel Management</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0A0A0A; color: #FFFFFF; }
+        h1, h2, h3 { font-family: 'Outfit', sans-serif; }
+        .cyber-border { border: 1px solid rgba(57, 255, 20, 0.2); transition: 0.3s; }
+        .cyber-border:hover { border-color: #39FF14; box-shadow: 0 0 15px rgba(57, 255, 20, 0.2); }
+        .neon-text { color: #39FF14; text-shadow: 0 0 5px rgba(57, 255, 20, 0.5); }
+        .neon-bg { background-color: #39FF14; color: #000; }
+        .neon-bg:hover { background-color: #32e612; box-shadow: 0 0 20px rgba(57, 255, 20, 0.4); }
+        .glass-card { background: rgba(18, 18, 18, 0.8); backdrop-filter: blur(10px); }
+        .masonry { column-count: 2; column-gap: 1.5rem; }
+        @media (max-width: 768px) { .masonry { column-count: 1; } }
+    </style>
+</head>
+<body class="selection:bg-[#39FF14] selection:text-black">
+
+    <!-- Navigation -->
+    <nav class="flex justify-between items-center px-8 py-6 max-w-7xl mx-auto">
+        <div class="text-2xl font-black tracking-tighter">[NAME<span class="neon-text">.</span>]</div>
+        <div class="hidden md:flex gap-8 text-sm font-medium uppercase tracking-widest text-gray-400">
+            <a href="#work" class="hover:text-[#39FF14]">Portfolio</a>
+            <a href="#pricing" class="hover:text-[#39FF14]">Pricing</a>
+            <a href="#workflow" class="hover:text-[#39FF14]">Process</a>
+        </div>
+        <a href="YOUR_FIVERR_LINK" class="cyber-border px-5 py-2 text-xs font-bold uppercase tracking-widest hover:bg-[#39FF14] hover:text-black">Let's Talk</a>
+    </nav>
+
+    <!-- Section 1: Hero Header -->
+    <header class="relative pt-20 pb-32 px-6 overflow-hidden">
+        <div class="max-w-5xl mx-auto text-center relative z-10">
+            <span class="inline-block mb-4 px-3 py-1 border border-[#39FF14] text-[#39FF14] text-[10px] font-bold uppercase tracking-widest rounded-full">Available for Q4 2024 Projects</span>
+            <h1 class="text-6xl md:text-8xl font-black mb-6 leading-tight">STOP EDITING.<br><span class="neon-text italic">START GROWING.</span></h1>
+            <p class="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed">
+                I provide a 360° YouTube solution. From high-retention explanatory editing to viral-click thumbnails and metadata SEO—I handle the entire production.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="YOUR_FIVERR_LINK" class="neon-bg px-10 py-5 rounded-sm font-black uppercase tracking-tighter text-lg transition-all transform hover:-translate-y-1">
+                    Get Your First Video
+                </a>
+            </div>
+        </div>
+        <!-- Decorative Glow -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-[#39FF14] opacity-[0.03] blur-[120px] rounded-full"></div>
+    </header>
+
+    <!-- Section 2: USPs -->
+    <section class="py-24 px-6 bg-[#0E0E0E]">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="glass-card p-10 cyber-border">
+                <div class="w-12 h-12 mb-6 flex items-center justify-center border border-[#39FF14] text-[#39FF14]">01</div>
+                <h3 class="text-2xl font-bold mb-4">Dynamic Explainer Editing</h3>
+                <p class="text-gray-400 leading-relaxed">Fast-paced cuts, motion graphics, and storytelling techniques engineered to maximize your retention graph.</p>
+            </div>
+            <div class="glass-card p-10 cyber-border">
+                <div class="w-12 h-12 mb-6 flex items-center justify-center border border-[#39FF14] text-[#39FF14]">02</div>
+                <h3 class="text-2xl font-bold mb-4">High-CTR Thumbnails</h3>
+                <p class="text-gray-400 leading-relaxed">Psychologically driven designs built to stop the scroll. I test color theory and focal points to win the click.</p>
+            </div>
+            <div class="glass-card p-10 cyber-border">
+                <div class="w-12 h-12 mb-6 flex items-center justify-center border border-[#39FF14] text-[#39FF14]">03</div>
+                <h3 class="text-2xl font-bold mb-4">Full-Service SEO</h3>
+                <p class="text-gray-400 leading-relaxed">Data-backed titles and A/B tested descriptions designed to trigger the YouTube recommendation algorithm.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Portfolio Showcase -->
+    <section id="work" class="py-24 px-6 max-w-7xl mx-auto">
+        <h2 class="text-4xl font-black mb-16 uppercase tracking-tighter">Recent <span class="neon-text">Productions</span></h2>
+        <div class="masonry">
+            <!-- Video Placeholder -->
+            <div class="mb-6 break-inside-avoid glass-card cyber-border p-4">
+                <div class="aspect-video bg-zinc-900 mb-4 flex items-center justify-center">
+                    <span class="text-zinc-700 font-bold uppercase tracking-widest text-xs italic">Video Player Placeholder</span>
+                </div>
+                <h4 class="font-bold">The Future of AI Architecture</h4>
+                <p class="text-xs text-gray-500 uppercase mt-1">Editing & Motion Graphics</p>
+            </div>
+            <!-- Image Placeholder -->
+            <div class="mb-6 break-inside-avoid glass-card cyber-border p-4">
+                <div class="aspect-[4/5] bg-zinc-900 mb-4 flex items-center justify-center">
+                     <span class="text-zinc-700 font-bold uppercase tracking-widest text-xs italic">Thumbnail Gallery</span>
+                </div>
+                <h4 class="font-bold">Tech Review Series</h4>
+                <p class="text-xs text-gray-500 uppercase mt-1">Visual Design</p>
+            </div>
+             <!-- Add more cards as needed -->
+        </div>
+    </section>
+
+    <!-- Section 4: Pricing -->
+    <section id="pricing" class="py-24 px-6 bg-[#0E0E0E]">
+        <div class="max-w-3xl mx-auto text-center border-2 border-[#39FF14] p-12 relative">
+            <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#39FF14] text-black px-6 py-1 text-sm font-black uppercase">Most Popular</div>
+            <h2 class="text-5xl font-black mb-4 uppercase">Total Channel Management</h2>
+            <div class="text-[#39FF14] text-4xl font-black mb-8">$499 <span class="text-lg text-gray-500 font-normal">/ per video</span></div>
+            <ul class="text-gray-300 space-y-4 mb-10 text-left max-w-md mx-auto">
+                <li class="flex items-center gap-3">✓ 1080p/4K Cinematic Export</li>
+                <li class="flex items-center gap-3">✓ Professional Color Grading</li>
+                <li class="flex items-center gap-3">✓ Sound Design & SFX</li>
+                <li class="flex items-center gap-3">✓ 2x High-CTR Custom Thumbnails</li>
+                <li class="flex items-center gap-3">✓ SEO Optimized Metadata</li>
+            </ul>
+            <a href="YOUR_FIVERR_LINK" class="inline-block w-full py-4 border border-[#39FF14] text-[#39FF14] font-bold uppercase tracking-widest hover:bg-[#39FF14] hover:text-black transition-all">Secure Your Slot</a>
+        </div>
+    </section>
+
+    <!-- Section 5: Workflow -->
+    <section id="workflow" class="py-24 px-6 max-w-7xl mx-auto">
+        <h2 class="text-center text-4xl font-black mb-20 uppercase">The <span class="neon-text">Blueprint</span></h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 relative">
+            <div class="text-center">
+                <h4 class="text-xl font-bold mb-4 text-[#39FF14]">01. Brief</h4>
+                <p class="text-gray-400">Send me your raw footage and the core idea via a shared Drive link.</p>
+            </div>
+            <div class="text-center">
+                <h4 class="text-xl font-bold mb-4 text-[#39FF14]">02. Creation</h4>
+                <p class="text-gray-400">I build the high-retention edit, craft the narrative, and design the thumbnail.</p>
+            </div>
+            <div class="text-center">
+                <h4 class="text-xl font-bold mb-4 text-[#39FF14]">03. Delivery</h4>
+                <p class="text-gray-400">You receive a ready-to-upload package optimized for the algorithm.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Footer -->
+    <footer class="py-20 px-6 border-t border-zinc-900 mt-20">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div>
+                <div class="text-2xl font-black tracking-tighter mb-2">[NAME<span class="neon-text">.</span>]</div>
+                <p class="text-gray-500 text-sm italic underline decoration-[#39FF14]">Affordable Quality for the Next Generation of Creators.</p>
+            </div>
+            <div class="flex gap-8 font-bold uppercase text-xs tracking-widest">
+                <a href="#" class="hover:text-[#39FF14]">Fiverr</a>
+                <a href="#" class="hover:text-[#39FF14]">YouTube</a>
+                <a href="mailto:your@email.com" class="hover:text-[#39FF14]">Email</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
